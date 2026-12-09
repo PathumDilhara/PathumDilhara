@@ -19,9 +19,11 @@ I am especially interested in:
 
 **Programming:** Python, Dart, Java
 
-**AI/ML:** PyTorch, TensorFlow/Keras, Transformers, BERT, CNN, NLP, Computer Vision, Reinforcement Learning, RAG
+**AI/ML:** PyTorch, TensorFlow/Keras, Transformers, BERT, CNN, NLP, Computer Vision, Reinforcementa Learning, RAG
 
 **Mobile:** Flutter, Riverpod, GoRouter
+
+**Frontend Development:** Next.js
 
 **Backend:** FastAPI, Spring Boot
 
