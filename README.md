@@ -63,13 +63,6 @@ An in-progress AI-powered learning platform designed to help students interact w
 
 This section provides only high-level private development experience. Repository details and implementation information are not publicly disclosed.
 
-## GitHub Statistics
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=PathumDilhara&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent&amp;hide_title=true">
-  <img alt="Pathum Dilhara's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=PathumDilhara&amp;show_icons=true&amp;hide_border=true&amp;theme=default&amp;hide_title=true">
-</picture>
-
 ## Connect
 
 - [GitHub](https://github.com/PathumDilhara)
